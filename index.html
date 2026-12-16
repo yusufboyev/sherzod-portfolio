@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sherzod — Dasturchi | Sayt va Telegram bot</title>
+  <meta name="description" content="Sherzod — Python, PHP, HTML, CSS dasturchisi. Veb-sayt va Telegram bot tayyorlayman.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#"><img class="logo-img" src="rasm.webp" alt="Sherzod" onerror="this.remove()">sherzod<span>_</span><i>dev</i></a>
+      <nav>
+        <a href="#skills">Skills</a>
+        <a href="#services">Xizmatlar</a>
+        <a href="#price">Narxlar</a>
+        <a class="nav-btn" href="#contact">Start loyihani</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="status"><span class="dot"></span> 16 yosh • Buyurtmaga ochiqman</p>
+        <h1>Salom, men<br><span class="accent">Sherzod</span>.<br>Kod yozib, sayt<br>va bot yarataman.</h1>
+        <p class="lead">Python, PHP, HTML va CSS yordamida biznesingiz uchun ishlaydigan veb-sayt va Telegram bot tayyorlayman.</p>
+        <div class="cta">
+          <a class="btn btn-solid" href="#contact">Loyiha boshlash →</a>
+          <a class="btn btn-ghost" href="https://t.me/yusubov_747" target="_blank" rel="noopener">Telegram ↗ @yusubov_747</a>
+        </div>
+      </div>
+
+      <div class="code-window" aria-hidden="true">
+        <div class="code-bar"><span></span><span></span><span></span><em>mening_kodim.py</em></div>
+        <pre><code><span class="kw">def</span> <span class="fn">salom</span>(ism):
+    <span class="kw">return</span> <span class="str">f"Salom, {ism}!"</span>
+
+<span class="cm"># Men biladiganlar:</span>
+skills = [<span class="str">"Python"</span>, <span class="str">"PHP"</span>,
+          <span class="str">"HTML"</span>, <span class="str">"CSS"</span>]
+
+<span class="fn">print</span>(salom(<span class="str">"mijoz"</span>))
+<span class="cm"># → saytingiz tayyor!</span></code></pre>
+      </div>
+    </div>
+
+    <div class="wrap chips">
+      <span>🐍 Python — botlar</span>
+      <span>php PHP — backend</span>
+      <span>&lt;/&gt; HTML / CSS — dizayn</span>
+      <span>✈ Telegram bot</span>
+      <span>🌐 Veb-sayt</span>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section id="skills">
+      <p class="label">// bilimlarim</p>
+      <h2>Nima qila olaman?</h2>
+      <div class="bento">
+        <article class="tile wide">
+          <h3>Telegram botlar</h3>
+          <p>Menyu, tugmalar, buyurtma qabul qilish va avtomatik javoblar — Python yordamida.</p>
+          <p class="tags"><span>python-telegram-bot</span><span>BotFather</span></p>
+        </article>
+        <article class="tile">
+          <h3>PHP backend</h3>
+          <p>Aloqa formasi, ma'lumot saqlash, oddiy admin funksiyalar.</p>
+        </article>
+        <article class="tile">
+          <h3>HTML / CSS</h3>
+          <p>Har qanday ekranda ochiladigan, tez va chiroyli sahifalar.</p>
+        </article>
+        <article class="tile">
+          <h3>16+</h3>
+          <p><strong style="color:var(--text)">Portfel loyihalar</strong><br>Sayt, PHP forma, Telegram bot namunalari tayyor.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="services">
+      <p class="label">// xizmatlar</p>
+      <h2>Xizmatlar</h2>
+      <div class="rows">
+        <a class="row" href="#contact"><span class="num">01</span><span class="row-title">Landing sahifa</span><span class="row-desc">Bitta mahsulot uchun sotuv sahifasi</span><span class="row-price">50 $ dan</span><span class="arrow">→</span></a>
+        <a class="row" href="#contact"><span class="num">02</span><span class="row-title">Telegram bot</span><span class="row-desc">Buyurtma qabul qiladigan bot</span><span class="row-price">50 $ dan</span><span class="arrow">→</span></a>
+        <a class="row" href="#contact"><span class="num">03</span><span class="row-title">PHP sayt</span><span class="row-desc">Forma va baza bilan sayt</span><span class="row-price">200 $ dan</span><span class="arrow">→</span></a>
+      </div>
+    </section>
+
+    <section id="price">
+      <p class="label">// narxlar</p>
+      <h2>Qancha turadi?</h2>
+      <div class="bento">
+        <article class="tile price-tile">
+          <h3>Landing</h3><p class="big-price">50 USD</p>
+          <p>1 sahifa • mobil versiya • aloqa formasi<br><strong>Muddat: 2–3 kun</strong></p>
+        </article>
+        <article class="tile price-tile hot">
+          <h3>Telegram bot</h3><p class="big-price">50 USD</p>
+          <p>Menyu • buyurtma • avtomatik javob<br><strong>Muddat: 2–4 kun</strong></p>
+        </article>
+        <article class="tile price-tile">
+          <h3>Biznes sayt</h3><p class="big-price">200 USD</p>
+          <p>5 sahifa • PHP • qo'llab-quvvatlash<br><strong>Muddat: 5–7 kun</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <p class="label">// aloqa</p>
+      <h2>Loyihangizni yozing</h2>
+      <div class="contact-grid">
+        <form id="contactFormStatic">
+          <label>Ismingiz<input name="name" required placeholder="Ismingiz"></label>
+          <label>Telefon<input name="phone" required type="tel" placeholder="+998 ..."></label>
+          <label>Xabar<textarea name="message" rows="4" required placeholder="Nima kerak? Masalan: do'konim uchun bot kerak"></textarea></label>
+          <button class="btn btn-solid btn-full" type="submit">Yuborish →</button>
+          <p id="formResult" role="status" style="color:var(--green);margin:0"></p>
+        </form>
+        <aside class="side-card">
+          <h3>Tezroq yozish uchun</h3>
+          <p>Telegramda yozing — odatda shu kuni javob beraman.</p>
+          <a class="btn btn-ghost" href="https://t.me/yusubov_747" target="_blank" rel="noopener">✈ @yusubov_747</a>
+          <ul class="checklist">
+            <li>✓ Bepul maslahat</li>
+            <li>✓ Namuna tayyorlab ko'rsatish</li>
+            <li>✓ Aniq muddat va narx</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>sherzod_dev © 2026</span>
+      <a href="https://t.me/yusubov_747" target="_blank" rel="noopener">@yusubov_747 ↗</a>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("contactFormStatic").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var f = new FormData(e.target);
+      document.getElementById("formResult").textContent =
+        "Rahmat, " + f.get("name") + "! Telegram ochilmoqda — xabaringizni shu yerda yuboring.";
+      window.open("https://t.me/yusubov_747", "_blank");
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
